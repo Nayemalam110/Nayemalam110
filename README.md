@@ -42,7 +42,7 @@
 
 ### Featured Open-Source Repository
 
-- **[flutter-clean-architecture-starter](https://github.com/Nayemalam110/flutter-clean-architecture-starter)** — Production-ready Flutter Clean Architecture starter template demonstrating feature-first modularization, typed `Result<T>` error handling, Dio API client with auth/retry interceptors, Provider state management, offline cache fallback, and unit + widget tests. Designed around the architecture patterns I use to onboard and mentor Flutter teams.
+- **[flutter-production-template](https://github.com/Nayemalam110/flutter-production-template)** — My production Flutter boilerplate built with **RxDart (`RxResponseInt` / `BehaviorSubject` + `StreamBuilder`)**, **`DioSingleton`**, **`GetIt` DI**, **`GetStorage`**, **`ScreenUtil`**, and feature-first `rx_*` vertical slices (Auth, Products + Pagination, Product Details, Profile, Error Handling, and unit tests). Designed around the exact architecture I use in client apps and teach to 40+ Flutter developers.
 
 ---
 
